@@ -1,4 +1,8 @@
-# DevOps Capstone Template
+# Accounts Microservice – DevOps Technical Review
+
+[![CI Build](https://github.com/mohamedmostafafinancial-dotcom/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/mohamedmostafafinancial-dotcom/devops-capstone-project/actions/workflows/ci-build.yaml)
+
+> Technical review build from the official IBM starter and independently tested lab files; not a declaration of learner authorship or final assessment submission.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
